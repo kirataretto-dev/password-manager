@@ -582,3 +582,30 @@ a:focus-visible {
         scroll-behavior: auto
     }
 }
+
+/* 生成結果は長い文字列でも枠内に収める */
+.result {
+    height: auto;
+    min-height: 58px
+}
+
+.result-placeholder {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    user-select: text
+}
+
+.options>span {
+    font-size: 14px
+}
+
+.options em {
+    color: var(--muted);
+    font-size: 12px;
+    font-style: normal;
+    margin-left: 3px
+}
+
+button:not(:disabled) {
+    cursor: pointer
+}
